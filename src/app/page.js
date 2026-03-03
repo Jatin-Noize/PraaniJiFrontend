@@ -413,7 +413,7 @@
 "use client";
 import { useState, useRef, useEffect } from "react";
 
-const API = "http://localhost:5000" || "https://praaniji.onrender.com";
+const API = "https://praaniji.onrender.com";
 const userId = "user_" + Date.now();
 
 const TRAIN_IDLE = null;
